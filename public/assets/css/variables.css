@@ -6,8 +6,12 @@
    */
 
   /* Brand color - customize this! */
-  --brand: #ea4125;
+  /*--brand: #ea4125;*/
   --brand-hover: #c73620;
+  --brand-hue: 35; /* 0-360: Change to any color */
+  --brand-saturation: 100%; /* Color intensity */
+  --brand-lightness: 69%; /* Brightness */
+}
 
   /* Grayscale palette - CityLights inspired */
   --very-light-gray: #b7c5d3;
